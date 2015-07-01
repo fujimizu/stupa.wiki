@@ -1,6 +1,6 @@
-[Tutorial in Japanese](Tutorial_ja.md)
+[Tutorial in Japanese](Tutorial (Japanese))
 
-[Tutorial in English](Tutorial_en.md)
+[Tutorial in English](Tutorial (English))
 
 ## Overview ##
 
