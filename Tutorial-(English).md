@@ -1,7 +1,3 @@
-_Tutorial of Stupa in English_
-
-
-
 # Introduction #
 
 Stupa is an associative search engine. You can search related documents with high performance and high precision. Since document data and inverted indexes are kept in memory, stupa reflects updates of documents in search results in real time.
